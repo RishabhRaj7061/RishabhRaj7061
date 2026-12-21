@@ -47,15 +47,19 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 - [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) — Jupyter notebook analysing sales and profit by month, category, sub-category, and customer segment with Pandas and Plotly.
 - [Python Contribution Tracker](https://github.com/RishabhRaj7061/python-contribution-tracker) — Python CLI development journal that records daily learning activity in a Markdown log.
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&theme=tokyonight&hide_border=true" alt="Rishabh Raj GitHub stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRaj7061&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github&card_width=495" alt="Rishabh Raj GitHub stats" width="56%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRaj7061&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&card_width=350" alt="Top languages" width="42%" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=RishabhRaj7061&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RishabhRaj7061&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="95%" />
 </p>
 
 ## Certifications
