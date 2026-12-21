@@ -4,17 +4,17 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;AI+%2F+LLM+Application+Developer;FastAPI+%7C+RAG+%7C+Streamlit" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Python+%26+AI+Developer;Building+LLM+%2F+RAG+Applications;FastAPI+Backend+%E2%80%A2+Streamlit+Frontend" alt="Typing SVG" />
   </a>
 </p>
 
 # Hi, I'm Rishabh Raj 👋
 
-Entry-level Python backend & AI/LLM application developer. I build backend services and applied AI applications with Python, FastAPI, RAG, and LLM integrations, using **Streamlit as the frontend** for my AI apps.
+Entry-level **Python & AI Application Developer** who builds complete AI apps — FastAPI backend APIs, RAG/LLM features, and a Streamlit frontend.
 
 🎓 B.Tech in Information Technology (2023–2027), Rungta University  
 💼 AI/ML Intern at Maincrafts Technology (Dec 2026)  
-🔭 Seeking a fresher role in Python development, backend engineering, or applied AI/LLM application development.
+🔭 Seeking a fresher role in Python development, AI/LLM application development, or backend engineering.
 
 ## Skills
 
@@ -69,9 +69,9 @@ Entry-level Python backend & AI/LLM application developer. I build backend servi
 - [LinkedIn](https://www.linkedin.com/in/rishabh-raj-a14790266)
 - [GitHub](https://github.com/RishabhRaj7061)
 
-🌱 Currently learning and building in Python backend development and applied AI/LLM applications.
+🌱 Currently learning and building complete AI applications with Python, FastAPI, RAG/LLM features, and Streamlit.
 
-💼 Open to fresher opportunities in Python development, backend engineering, and applied AI/LLM application development.
+💼 Open to fresher opportunities in Python development, AI/LLM application development, and backend engineering.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer wave" width="100%" />
