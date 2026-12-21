@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Rishabh Raj 👋
 
-<!--
-**RishabhRaj7061/RishabhRaj7061** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst & AI Developer building projects in Data Analysis and AI — turning data into insights and exploring practical applications of Machine Learning and Retrieval-Augmented Generation (RAG).
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages & Querying:** Python, SQL
+- **Data Analysis:** Pandas, data cleaning, exploratory data analysis
+- **AI & Machine Learning:** Machine Learning, RAG
+
+## Featured Projects
+
+- [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) — data analysis project exploring e-commerce data.
+- [RAG-based DocuBot](https://github.com/RishabhRaj7061/Rag-based-docubot) — a document question-answering project built around RAG.
+- [AI Job Placement Assistant](https://github.com/RishabhRaj7061/AI-Job-Placement-Assistant) — an AI assistant project focused on job placement.
+- [Python Contribution Tracker](https://github.com/RishabhRaj7061/python-contribution-tracker) — a Python project for tracking contributions.
+
+## Currently
+
+🌱 Currently learning and building in data analysis, machine learning, and AI.
+
+💼 Open to opportunities in Data Analysis and AI.
