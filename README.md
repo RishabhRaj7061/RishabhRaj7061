@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Rishabh%20Raj&fontSize=70&fontAlignY=35&animation=fadeIn" alt="Rishabh Raj" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;AI+%2F+LLM+Application+Developer;FastAPI+%7C+RAG+%7C+Streamlit" alt="Typing SVG" />
+  </a>
+</p>
+
 # Hi, I'm Rishabh Raj 👋
 
 Entry-level Python backend & AI/LLM application developer. I build backend services and applied AI applications with Python, FastAPI, RAG, and LLM integrations, using **Streamlit as the frontend** for my AI apps.
@@ -7,6 +17,17 @@ Entry-level Python backend & AI/LLM application developer. I build backend servi
 🔭 Seeking a fresher role in Python development, backend engineering, or applied AI/LLM application development.
 
 ## Skills
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 - **Languages:** Python
 - **Backend:** FastAPI, REST APIs, Pydantic, SQLModel, async programming, SSE, WebSockets
@@ -26,6 +47,17 @@ Entry-level Python backend & AI/LLM application developer. I build backend servi
 - [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) — Jupyter notebook analysing sales and profit by month, category, sub-category, and customer segment with Pandas and Plotly.
 - [Python Contribution Tracker](https://github.com/RishabhRaj7061/python-contribution-tracker) — Python CLI development journal that records daily learning activity in a Markdown log.
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&theme=tokyonight&hide_border=true" alt="Rishabh Raj GitHub stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRaj7061&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=RishabhRaj7061&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+</p>
+
 ## Certifications
 
 - Python Training — Aptron
@@ -40,3 +72,7 @@ Entry-level Python backend & AI/LLM application developer. I build backend servi
 🌱 Currently learning and building in Python backend development and applied AI/LLM applications.
 
 💼 Open to fresher opportunities in Python development, backend engineering, and applied AI/LLM application development.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer wave" width="100%" />
+</p>
