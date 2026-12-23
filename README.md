@@ -47,6 +47,7 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps â€
 - [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) â€” Jupyter notebook analysing sales and profit by month, category, sub-category, and customer segment with Pandas and Plotly.
 - [Python Contribution Tracker](https://github.com/RishabhRaj7061/python-contribution-tracker) â€” Python CLI development journal that records daily learning activity in a Markdown log.
 
+
 ## ðŸ“Š GitHub Stats
 
 <p align="center">
@@ -61,6 +62,10 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps â€
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RishabhRaj7061&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="95%" />
 </p>
+
+## Recent Work
+
+- [House Price Prediction - Model Comparison](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price) - Maincrafts AI/ML Task 2: six regression models on California Housing, HistGradientBoosting best at R2 = 0.8508, with documented results and unit tests.
 
 ## Certifications
 
