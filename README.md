@@ -56,7 +56,7 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps â€
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=RishabhRaj7061&theme=tokyonight&hide_border=true&v=20261223" alt="GitHub streak stats" />
+  <img src="./profile/streak.svg" alt="GitHub streak stats" />
 </p>
 
 <p align="center">
