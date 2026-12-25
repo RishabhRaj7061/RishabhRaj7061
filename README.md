@@ -51,8 +51,8 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps â€
 ## ðŸ“Š GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&include_all_commits=true&v=20261223&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github&card_width=495" alt="Rishabh Raj GitHub stats" width="56%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRaj7061&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&card_width=350&v=20261223" alt="Top languages" width="42%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&include_all_commits=true&v=20261225-1343&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github&card_width=495" alt="Rishabh Raj GitHub stats" width="56%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRaj7061&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&card_width=350&v=20261225-1343" alt="Top languages" width="42%" />
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps â€
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RishabhRaj7061&v=20261223&theme=tokyo-nighte_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="95%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RishabhRaj7061&v=20261225-1343&theme=tokyo-nighte_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="95%" />
 </p>
 
 ## Recent Work
