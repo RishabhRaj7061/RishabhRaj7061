@@ -12,9 +12,9 @@
 
 Entry-level **Python & AI Application Developer** who builds complete AI apps — FastAPI backend APIs, RAG/LLM features, and a Streamlit frontend.
 
-🎓 B.Tech in Information Technology (2023–2027), Rungta University  
-💼 AI/ML Intern at Maincrafts Technology (Dec 2026)  
-🔭 Seeking a fresher role in Python development, AI/LLM application development, or backend engineering.
+- 🎓 B.Tech in Information Technology (2023–2027), Rungta University
+- 💼 AI/ML Intern at Maincrafts Technology (Dec 2026)
+- 🔭 Seeking a fresher role in Python development, AI/LLM application development, or backend engineering.
 
 ## Skills
 
@@ -39,28 +39,27 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 
 ## Featured Projects
 
-- [RAG-Based DocuBot](https://github.com/RishabhRaj7061/Rag-based-docubot) — Python, FastAPI, Streamlit, LLMs, and ChromaDB. PDF question answering with document chunking, embeddings, and semantic search.
-- [AI Job Placement Assistant](https://github.com/RishabhRaj7061/AI-Job-Placement-Assistant) — Python, Pydantic, and Groq. Extracts structured job and resume data from text and PDF files.
+- [RAG-Based DocuBot](https://github.com/RishabhRaj7061/Rag-based-docubot) — Python, FastAPI, Streamlit, LLMs, and ChromaDB. PDF question answering with document chunking, combining **TF-IDF retrieval** with embeddings and semantic search so exact keyword matches and meaning-based matches both surface relevant passages.
+- [AI Job Placement Assistant](https://github.com/RishabhRaj7061/AI-Job-Placement-Assistant) — Python, Pydantic, and Groq. Extracts structured job and resume data from text and PDF files, with a **"See my match"** view that explains how a resume aligns with a role and a **"Download report"** option to save the analysis. [Live demo](https://ai-job-placement-frontend-1wvp.onrender.com) · [Source code](https://github.com/RishabhRaj7061/AI-Job-Placement-Assistant)
 
 ## Other Projects
 
-- [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) — Jupyter notebook analysing sales and profit by month, category, sub-category, and customer segment with Pandas and Plotly.
+- [E-commerce Data Analysis](https://github.com/RishabhRaj7061/E-commerce-Data-Analysis) — Jupyter notebook analysing sales and profit by month, category, sub-category, and customer segment with Pandas and Plotly.
 - [Python Contribution Tracker](https://github.com/RishabhRaj7061/python-contribution-tracker) — Python CLI development journal that records daily learning activity in a Markdown log.
-
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&include_all_commits=true&v=20261225-1418&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github&card_width=495" alt="Rishabh Raj GitHub stats" width="56%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRaj7061&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&card_width=350&v=20261225-1418" alt="Top languages" width="42%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Rishabh's GitHub stats" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=RishabhRaj7061&theme=tokyonight&hide_border=true" alt="Rishabh's GitHub streak" height="165" />
 </p>
 
 <p align="center">
-  <img src="./profile/streak.svg?v=20261225-1418" alt="GitHub streak stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRaj7061&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RishabhRaj7061&v=20261225-1418&theme=tokyo-nighte_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RishabhRaj7061&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
 </p>
 
 ## Recent Work
@@ -75,13 +74,11 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/rishabh-raj-a14790266)
+- [LinkedIn](https://www.linkedin.com/in/rishabh-raj-6ab4a52a5/)
 - [GitHub](https://github.com/RishabhRaj7061)
+
+---
 
 🌱 Currently learning and building complete AI applications with Python, FastAPI, RAG/LLM features, and Streamlit.
 
 💼 Open to fresher opportunities in Python development, AI/LLM application development, and backend engineering.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer wave" width="100%" />
-</p>
