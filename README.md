@@ -74,7 +74,7 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 
 ## Recent Work
 
-- [House Price Prediction - Model Comparison](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price) - Maincrafts AI/ML Task 2: six regression models on California Housing. HistGradientBoosting performed best (R² = 0.8508, MAE = 0.3090, RMSE = 0.4775 in $100k units), ahead of Random Forest and XGBoost; see the [full results table](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price/blob/main/model_comparison.csv) and [results notes](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price/blob/main/docs/RESULTS.md). The repo also includes unit tests and runnable examples.
+- [House Price Prediction - Model Comparison](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price) - Maincrafts AI/ML Task 2: six regression models on California Housing. Hist Gradient Boosting performed best (R² = 0.8508, MAE = 0.2929, RMSE = 0.4422 in $100k units), ahead of Random Forest (R² = 0.8160); see the [full results table](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price/blob/main/model_comparison.csv) and [results notes](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price/blob/main/docs/RESULTS.md). The repo also includes unit tests and runnable examples.
 
 ## Certifications
 
