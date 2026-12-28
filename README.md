@@ -48,6 +48,15 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 - [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) — Jupyter notebook analysing sales and profit by month, category, sub-category, and customer segment with Pandas and Plotly.
 - [Python Contribution Tracker](https://github.com/RishabhRaj7061/python-contribution-tracker) — Python CLI development journal that records daily learning activity in a Markdown log.
 
+## Start Here
+
+| If you want to see... | Start with |
+|---|---|
+| A deployed AI app | [AI Job Placement Assistant live demo](https://ai-job-placement-frontend-1wvp.onrender.com) — try **"See my match"**, then **"Download report"** |
+| RAG / document Q&A | [RAG-Based DocuBot](https://github.com/RishabhRaj7061/Rag-based-docubot) — TF-IDF retrieval with embeddings and semantic search over PDFs |
+| Machine-learning fundamentals | [House Price Prediction](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price) — six regression models compared with MAE, RMSE, and R², plus tests and documented results |
+| Data analysis | [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) — Pandas and Plotly notebook |
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -65,7 +74,7 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 
 ## Recent Work
 
-- [House Price Prediction - Model Comparison](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price) - Maincrafts AI/ML Task 2: six regression models on California Housing, HistGradientBoosting best at R2 = 0.8508, with documented results and unit tests.
+- [House Price Prediction - Model Comparison](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price) - Maincrafts AI/ML Task 2: six regression models on California Housing. HistGradientBoosting performed best (R² = 0.8508, MAE = 0.3090, RMSE = 0.4775 in $100k units), ahead of Random Forest and XGBoost; see the [full results table](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price/blob/main/model_comparison.csv) and [results notes](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price/blob/main/docs/RESULTS.md). The repo also includes unit tests and runnable examples.
 
 ## Certifications
 
