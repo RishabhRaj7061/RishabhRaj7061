@@ -12,9 +12,9 @@
 
 Entry-level **Python & AI Application Developer** who builds complete AI apps — FastAPI backend APIs, RAG/LLM features, and a Streamlit frontend.
 
-- 🎓 B.Tech in Information Technology (2023–2027), Rungta University
-- 💼 AI/ML Intern at Maincrafts Technology (Dec 2026)
-- 🔭 Seeking a fresher role in Python development, AI/LLM application development, or backend engineering.
+🎓 B.Tech in Information Technology (2023–2027), Rungta University  
+💼 AI/ML Intern at Maincrafts Technology (Dec 2026)  
+🔭 Seeking a fresher role in Python development, AI/LLM application development, or backend engineering.
 
 ## Skills
 
@@ -31,11 +31,12 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 
 - **Languages:** Python
 - **Backend:** FastAPI, REST APIs, Pydantic, SQLModel, async programming, SSE, WebSockets
-- **AI / LLM:** RAG, LLM integration, embeddings, semantic search, AI agents, tool calling, LangChain
+- **AI / LLM:** RAG, LLM integration, TF-IDF retrieval, embeddings, semantic search, AI agents, tool calling, LangChain
+- **Machine Learning:** scikit-learn, Pandas, NumPy, regression model comparison with MAE / RMSE / R²
 - **Frontend:** Streamlit
 - **Databases:** MongoDB, ChromaDB
 - **Core CS:** DSA, DBMS, OS
-- **Tools:** Git, GitHub, VS Code, Jupyter, Excel
+- **Tools:** Git, GitHub, VS Code, Jupyter, Pytest, Excel
 
 ## Featured Projects
 
@@ -44,14 +45,14 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 
 ## Other Projects
 
-- [E-commerce Data Analysis](https://github.com/RishabhRaj7061/E-commerce-Data-Analysis) — Jupyter notebook analysing sales and profit by month, category, sub-category, and customer segment with Pandas and Plotly.
+- [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) — Jupyter notebook analysing sales and profit by month, category, sub-category, and customer segment with Pandas and Plotly.
 - [Python Contribution Tracker](https://github.com/RishabhRaj7061/python-contribution-tracker) — Python CLI development journal that records daily learning activity in a Markdown log.
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Rishabh's GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com/?user=RishabhRaj7061&theme=tokyonight&hide_border=true" alt="Rishabh's GitHub streak" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Rishabh's GitHub stats" height="165" />
+  <img src="profile/streak.svg" alt="Rishabh's GitHub streak" height="165" />
 </p>
 
 <p align="center">
@@ -59,7 +60,7 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RishabhRaj7061&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.rishabhraj7061.workers.dev/graph?username=RishabhRaj7061&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution activity graph" />
 </p>
 
 ## Recent Work
@@ -74,7 +75,7 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/rishabh-raj-6ab4a52a5/)
+- [LinkedIn](https://www.linkedin.com/in/rishabh-raj-a14790266)
 - [GitHub](https://github.com/RishabhRaj7061)
 
 ---
@@ -82,3 +83,7 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 🌱 Currently learning and building complete AI applications with Python, FastAPI, RAG/LLM features, and Streamlit.
 
 💼 Open to fresher opportunities in Python development, AI/LLM application development, and backend engineering.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=fadeIn" width="100%" />
+</p>
