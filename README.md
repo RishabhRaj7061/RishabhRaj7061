@@ -13,7 +13,7 @@
 Entry-level **Python & AI Application Developer** who builds complete AI apps — FastAPI backend APIs, RAG/LLM features, and a Streamlit frontend.
 
 🎓 B.Tech in Information Technology (2023–2027), Rungta University  
-💼 AI/ML Intern at Maincrafts Technology (Dec 2026)  
+💼 AI/ML Intern at Maincrafts Technology (Dec 2026) 
 🔭 Seeking a fresher role in Python development, AI/LLM application development, or backend engineering.
 
 ## Skills
@@ -60,16 +60,16 @@ Entry-level **Python & AI Application Developer** who builds complete AI apps �
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RishabhRaj7061&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Rishabh's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.zcy.dev/api?username=RishabhRaj7061&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Rishabh's GitHub stats" height="165" />
   <img src="profile/streak.svg" alt="Rishabh's GitHub streak" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRaj7061&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="https://github-readme-stats.zcy.dev/api/top-langs/?username=RishabhRaj7061&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.rishabhraj7061.workers.dev/graph?username=RishabhRaj7061&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RishabhRaj7061&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution activity graph" />
 </p>
 
 ## Recent Work
