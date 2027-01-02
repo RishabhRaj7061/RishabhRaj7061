@@ -22,21 +22,21 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq LLM" />
+  <img src="https://img.shields.io/badge/TF--IDF_Retrieval-4B8BBE?style=for-the-badge" alt="TF-IDF Retrieval" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 - **Languages:** Python
 - **Backend:** FastAPI, REST APIs, Pydantic, SQLModel, async programming, SSE, WebSockets
-- **AI / LLM:** RAG, LLM integration, TF-IDF retrieval, embeddings, semantic search, AI agents, tool calling, LangChain
+- **AI / LLM:** RAG, TF-IDF retrieval, Groq LLM integration, OCR
 - **Machine Learning:** scikit-learn, Pandas, NumPy, regression model comparison with MAE / RMSE / R²
-- **Frontend:** Streamlit
-- **Databases:** MongoDB, ChromaDB
+- **Frontend:** Streamlit, HTML/CSS
+- **Databases:** SQLite, SQL
 - **Core CS:** DSA, DBMS, OS
-- **Tools:** Git, GitHub, VS Code, Jupyter, Pytest, Excel
+- **Tools:** Git, GitHub, VS Code, Jupyter, Pytest
 
 ## Featured Projects
 
