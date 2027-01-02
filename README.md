@@ -10,7 +10,7 @@
 
 # Hi, I'm Rishabh Raj 👋
 
-Entry-level **Python & AI Application Developer** who builds complete AI apps — FastAPI backend APIs, RAG/LLM features, and a Streamlit frontend.
+**Python & AI Developer | FastAPI • RAG/LLM • Streamlit | Building AI Applications** — entry-level developer who builds complete AI apps with FastAPI backend APIs, RAG/LLM features, and Streamlit frontends.
 
 🎓 B.Tech in Information Technology (2023–2027), Rungta University  
 💼 AI/ML Intern at Maincrafts Technology (Dec 2026) 
