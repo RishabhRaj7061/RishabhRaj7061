@@ -72,6 +72,12 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=RishabhRaj7061&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution activity graph" />
 </p>
 
+## Experience
+
+**AI/ML Intern, Maincrafts Technology, Remote, 14-29 Dec 2026**
+
+- House Price Prediction project: compared six regression models on California Housing; Hist Gradient Boosting performed best (RMSE 0.4422, R2 0.8508).
+
 ## Recent Work
 
 - [House Price Prediction - Model Comparison](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price) - Maincrafts AI/ML Task 2: six regression models on California Housing. Hist Gradient Boosting performed best (R² = 0.8508, MAE = 0.2929, RMSE = 0.4422 in $100k units), ahead of Random Forest (R² = 0.8160); see the [full results table](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price/blob/main/model_comparison.csv) and [results notes](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price/blob/main/docs/RESULTS.md). The repo also includes unit tests and runnable examples.
