@@ -40,8 +40,8 @@
 
 ## Featured Projects
 
-- [RAG-Based DocuBot](https://github.com/RishabhRaj7061/Rag-based-docubot) — Python, FastAPI, Streamlit, LLMs, and ChromaDB. PDF question answering with document chunking, combining **TF-IDF retrieval** with embeddings and semantic search so exact keyword matches and meaning-based matches both surface relevant passages.
-- [AI Job Placement Assistant](https://github.com/RishabhRaj7061/AI-Job-Placement-Assistant) — Python, Pydantic, and Groq. Extracts structured job and resume data from text and PDF files, with a **"See my match"** view that explains how a resume aligns with a role and a **"Download report"** option to save the analysis. [Live demo](https://ai-job-placement-frontend-1wvp.onrender.com) · [Source code](https://github.com/RishabhRaj7061/AI-Job-Placement-Assistant)
+- [RAG-Based DocuBot](https://github.com/RishabhRaj7061/Rag-based-docubot) — Python, FastAPI, Streamlit, and Groq LLMs. PDF question answering with document chunking and **TF-IDF retrieval** to surface relevant passages. [Live demo](https://rag-based-docubot.streamlit.app/) · [Source code](https://github.com/RishabhRaj7061/Rag-based-docubot)
+- [AI Job Placement Assistant](https://github.com/RishabhRaj7061/AI-Job-Placement-Assistant) — Python, Pydantic, and Groq. Extracts structured job and resume data from text and PDF files, with a **"See my match"** view that explains how a resume aligns with a role and a **"Download report"** option to save the analysis. [Live demo](https://ai-job-placement-frontend-1wvp.onrender.com/) · [Source code](https://github.com/RishabhRaj7061/AI-Job-Placement-Assistant)
 
 ## Other Projects
 
