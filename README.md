@@ -84,6 +84,7 @@
 
 ## Certifications
 
+- Google AI Educator Series for India (Oct 2026)
 - Python Training — Aptron
 - FastAPI with Gen AI — Udemy
 - Data Science course — Code With Harry
