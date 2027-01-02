@@ -53,7 +53,7 @@
 | If you want to see... | Start with |
 |---|---|
 | A deployed AI app | [AI Job Placement Assistant live demo](https://ai-job-placement-frontend-1wvp.onrender.com) — try **"See my match"**, then **"Download report"** |
-| RAG / document Q&A | [RAG-Based DocuBot](https://github.com/RishabhRaj7061/Rag-based-docubot) — TF-IDF retrieval with embeddings and semantic search over PDFs |
+| RAG / document Q&A | [RAG-Based DocuBot](https://github.com/RishabhRaj7061/Rag-based-docubot) — TF-IDF retrieval over PDFs, with a live Streamlit demo |
 | Machine-learning fundamentals | [House Price Prediction](https://github.com/RishabhRaj7061/maincrafts-ai-ml-task2-house-price) — six regression models compared with MAE, RMSE, and R², plus tests and documented results |
 | Data analysis | [E-commerce Data Analysis](https://github.com/RishabhRaj7061/e_commerce_data_analysis_project-) — Pandas and Plotly notebook |
 
